@@ -55,3 +55,27 @@ Ogólnoprojektowe
 * zastanowić się jak zarządzać klastrami
   * kosztowne stawianie
   * kiedy niszczyć? opcje w konfiguracji? czas życia? po zakończeniu obliczeń?
+
+## 27 marca
+
+### Dalszy podział prac
+
+OpenStack - Swift -> Łukasz
+
+## 10 kwietnia
+
+### To Do
+
+OpenStack:
+* postawić klaster ze Sparkiem standalone (obraz Ubuntu)
+
+OpenShift:
+* jak postawić klaster na OpenStacku, co jest potrzebne zeby wysłać zadanie do OpenStacka
+* jak zniszczyć klaster
+* submitowanie przykładowego zadania na klaster ze Sparkiem
+
+Ogólnoprojektowe:
+* doprecyzować wymagania - co musi być podane w manifeście cartridge'a?
+* diagram sekwencji - jak będzie przetwarzany manifest?
+* diagram architektury
+* zdecydować jaki język programowania wspieramy w kontekście Sparka - Java, Python, Scala?
