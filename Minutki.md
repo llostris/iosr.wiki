@@ -79,3 +79,17 @@ Ogólnoprojektowe:
 * diagram sekwencji - jak będzie przetwarzany manifest?
 * diagram architektury
 * zdecydować jaki język programowania wspieramy w kontekście Sparka - Java, Python, Scala?
+
+## 17 kwietnia
+
+Klaster związany z cyklem życia aplikacji na OpenShift.
+* przy tworzeniu aplikacji kartridż tworzy klaster przez API Sahary
+* można pushować kolejne wersje aplikacji, co spowoduje wznowienie obliczeń na klastrze
+* wraz z usunięciem aplikacji z OpenShift klaster jest usuwany
+
+![](https://github.com/llostris/iosr/blob/wiki/images/20150417-diagram.jpg)
+
+Zadania
+* stworzyć kartridż w OpenShift, który będzie tworzyć klaster na OpenStacku przy użyciu API Sahary
+* sprecyzować wymagania, diagramy (na wiki)
+* Swift - proxy users (autoryzacja)
