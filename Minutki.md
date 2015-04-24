@@ -93,3 +93,15 @@ Zadania
 * stworzyć kartridż w OpenShift, który będzie tworzyć klaster na OpenStacku przy użyciu API Sahary
 * sprecyzować wymagania, diagramy (na wiki)
 * Swift - proxy users (autoryzacja)
+
+## 24 kwietnia
+
+Zadania
+* OpenShift tworzy klaster na Saharze (standalone)
+  * i odpala job na tym klastrze (opcjonalnie)
+* Sahara -> uruchamianie jobów
+* Spark uruchamiany za pomocą skryptów (YARN) na maszynie
+* maszyny łączą się z kontenerem Swifta
+
+Sahara
+* klaster Spark YARN powinien się dać postawić poprzez zwykły plugin do provisioningu, tylko kwestia innego użytego obrazu (stworzony przez Wojtka) // na przyszłość
