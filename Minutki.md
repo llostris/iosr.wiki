@@ -105,3 +105,36 @@ Zadania
 
 Sahara
 * klaster Spark YARN powinien się dać postawić poprzez zwykły plugin do provisioningu, tylko kwestia innego użytego obrazu (stworzony przez Wojtka) // na przyszłość
+
+## 7 maja
+
+### OpenShift/Sahara
+* instrukcja obsługi kartridża na wiki
+  * tworzenie aplikacji, specyfikacja manifestu, jak uploadować (pushować?)
+  * do czwartku (przed zajęciami) - godzin popołudniowych
+* tworzenie klastra dopiero przy pushu (?) - zapytać się mailowo
+
+### Sahara
+* rozwiązanie kwestii buga w obrazie Sparka
+  * dorzucić plik z palca/do fs obrazu
+* predefiniowane == stworzone wcześniej w OpenShift template'y klastrów
+  * kartridż ma korzystać z gotowych
+
+### Swift
+* skonfigurować dostęp do Swifta, na konkretnej maszynie, niekoniecznie jako zadanie
+
+### Spark
+* Wojtek
+  * pojawić się, przynajmniej zdalnie
+
+### na przyszłość
+* zastanowić się nad testami
+* testy integracyjne
+  * skrypt automatyzujący (tworzenie, pushowanie, usuwanie kartridża)
+  * testowanie połączenia ze Swiftem
+  * CI
+  * RHC (?)
+  * zadanie typu word-count
+
+
+
