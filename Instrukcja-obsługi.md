@@ -10,11 +10,11 @@
 3. W tym momencie jeśli zalogujemy się na OpenStacka zobaczymy, że klastry tworzone przez cartridge się właśnie uruchamiają
 4. Żeby usunąć wszystkie utworzone przy starcie cartridge'a obiekty należy wywołać funkcję stop w skrypcie kontrolnym, np.:
 
-`rhc ssh spark-test`
+ `rhc ssh spark-test`
 
-`cd $OPENSHIFT_SPARK_DIR`
+ `cd $OPENSHIFT_SPARK_DIR`
 
-`./bin/control stop`
+ `./bin/control stop`
 
 Uwagi:
 - skrypt zatrzymuje istniejący klaster przy pushu, a następnie uruchamia nowy; na ten moment brak usuwania klastrów z OpenStacka przy usuwaniu aplikacji
