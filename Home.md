@@ -5,3 +5,5 @@ Wiki projektowe dla projektu mającego na celu stworzenie kartridża do OpenShif
 [[Architektura]]
 
 [[Minutki]]
+
+[[Instrukcja obsługi]]
