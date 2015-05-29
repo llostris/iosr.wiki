@@ -137,4 +137,13 @@ Sahara
   * zadanie typu word-count
 
 
+## 22 maja
 
+* dokończenie implementacji
+  * tworzenie, niszczenie klastra
+  * uruchamianie zadanie
+  * ładowanie danych (np. CURL do HDFSa albo Swift)
+* przygotowanie do testów integracyjnych
+  * RHC
+  * odtworzyć cykl życia kartridża
+* Swift: test, rozproszone kopiowanie
