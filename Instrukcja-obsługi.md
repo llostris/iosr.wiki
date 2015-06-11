@@ -26,6 +26,7 @@ Uwagi:
 
 
 ## Schemat manifestu
+### Wersja 0.0.6
 Manifest jest plikiem w formacie YAML znajdującym się w głównym katalogu aplikacji.
 Powinien on zawierać następujące pola:
 - Cluster-Size
@@ -40,3 +41,13 @@ Powinien on zawierać następujące pola:
   Ścieżka do wykonywalnego pliku z zadaniem sparkowym w głównym repozytorium aplikacji, nie uwględniając początkowego "./". 
   Np. `Job-Binary-Path: SparkPi.jar`
   oznacza plik znajdujący się w lokalizacji $OPENSHIFT_REPO_DIR/SparkPi.jar
+
+### Wersja 0.0.7
+Zostały utworzone dodatkowe pola w manifeście:
+- Openstack-Url
+- Openstack-Username
+- Openstack-Password
+- Openstack-Tenant-Name
+- Neutron-Management-Network
+
+  Identyfikator sieci, w jakiej ma zostać utworzony klaster.
