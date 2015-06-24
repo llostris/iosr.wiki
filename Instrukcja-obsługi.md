@@ -1,5 +1,5 @@
 ## Instrukcja instalacji cartridge'a
-### Wersja 0.0.6
+### Wersja 0.0.8
 
 1. Należy stworzyć aplikację z webowym cartridge'm
 
@@ -22,11 +22,11 @@ Uwagi:
 - klaster i job zostaną utworzone przy pushu o ile istnieje plik manifest.yml w repozytorium aplikacji, a także podana w manifeście ścieżka do pliku wykonywalnego jest prawidłowa
 - skrypt zatrzymuje istniejący klaster przy pushu, a następnie uruchamia nowy
 - klastry są usuwane przy usunięciu aplikacji za pomocą komendy `rhc app delete`, **nie dzieje** się to natomiast w przypadku usuwania cartridge'a z geara (komenda `rhc cartridge remove`)
-- na ten moment nie obsługiwane są zadania wymagajace argumentów wywołania lub danych wejściowych
+- została dodana obsługa zadań wymagających danych wejściowych i wyjściowych znajdujących się w systemie HDFS
 
 
 ## Schemat manifestu
-### Wersja 0.0.6
+### Wersja 0.0.8
 Manifest jest plikiem w formacie YAML znajdującym się w głównym katalogu aplikacji.
 Powinien on zawierać następujące pola:
 - Cluster-Size
@@ -41,9 +41,6 @@ Powinien on zawierać następujące pola:
   Ścieżka do wykonywalnego pliku z zadaniem sparkowym w głównym repozytorium aplikacji, nie uwględniając początkowego "./". 
   Np. `Job-Binary-Path: SparkPi.jar`
   oznacza plik znajdujący się w lokalizacji $OPENSHIFT_REPO_DIR/SparkPi.jar
-
-### Wersja 0.0.7
-Zostały utworzone dodatkowe pola w manifeście:
 - Openstack-Url
 - Openstack-Username
 - Openstack-Password
@@ -51,3 +48,9 @@ Zostały utworzone dodatkowe pola w manifeście:
 - Neutron-Management-Network
 
   Identyfikator sieci, w jakiej ma zostać utworzony klaster.
+- Input-Id (opcjonalnie)
+  
+  Adres danych wejściowych w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołąne bez argumentów.
+- Output-Id (opcjonalnie) 
+
+  Adres pod którym zostanie umieszczony wynik wykonanego zadania - w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołąne bez argumentów.
