@@ -42,6 +42,8 @@ Powinien on zawierać następujące pola:
   Np. `Job-Binary-Path: SparkPi.jar`
   oznacza plik znajdujący się w lokalizacji $OPENSHIFT_REPO_DIR/SparkPi.jar
 - Openstack-Url
+
+  Adres url instancji OpenStacka, na której ma zostać utworzony klaster.
 - Openstack-Username
 - Openstack-Password
 - Openstack-Tenant-Name
@@ -50,7 +52,7 @@ Powinien on zawierać następujące pola:
   Identyfikator sieci, w jakiej ma zostać utworzony klaster.
 - Input-Id (opcjonalnie)
   
-  Adres danych wejściowych w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołąne bez argumentów.
+  Adres danych wejściowych w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołane bez argumentów.
 - Output-Id (opcjonalnie) 
 
-  Adres pod którym zostanie umieszczony wynik wykonanego zadania - w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołąne bez argumentów.
+  Adres pod którym zostanie umieszczony wynik wykonanego zadania - w systemie HDFS (rozpoczęty od `hdfs://`). Brak tego pola w manifeście spowoduje, że zadanie zostanie wywołane bez argumentów.
