@@ -1,5 +1,5 @@
 ## Instrukcja instalacji cartridge'a
-### Wersja 0.0.8
+### Wersja 0.0.9
 
 1. Należy stworzyć aplikację z webowym cartridge'm
 
@@ -20,13 +20,13 @@
 
 Uwagi:
 - klaster i job zostaną utworzone przy pushu o ile istnieje plik manifest.yml w repozytorium aplikacji, a także podana w manifeście ścieżka do pliku wykonywalnego jest prawidłowa
-- skrypt zatrzymuje istniejący klaster przy pushu, a następnie uruchamia nowy
+- klaster jest tworzony jeden raz w trakcie cyklu życia danej aplikacji na OpenShifcie
 - klastry są usuwane przy usunięciu aplikacji za pomocą komendy `rhc app delete`, **nie dzieje** się to natomiast w przypadku usuwania cartridge'a z geara (komenda `rhc cartridge remove`)
-- została dodana obsługa zadań wymagających danych wejściowych i wyjściowych znajdujących się w systemie HDFS
+- została dodana obsługa zadań wymagających danych wejściowych i wyjściowych znajdujących się w systemie HDFS - wymaga to podania adresów HDFS w manifeście
 
 
 ## Schemat manifestu
-### Wersja 0.0.8
+### Wersja 0.0.9
 Manifest jest plikiem w formacie YAML znajdującym się w głównym katalogu aplikacji.
 Powinien on zawierać następujące pola:
 - Cluster-Size
