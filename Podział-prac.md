@@ -18,6 +18,7 @@
 **Wojciech Jarosz**
 - stworzenie obrazu maszyny wirtualnej ze Sparkiem (działającym na Yarnie)
 - plugin do Sahary
+- krótkie sprawozdanie: [Link](https://github.com/llostris/iosr/raw/wiki/sprawozdanie_wjarosz.pdf)
 
 **Łukasz Sękalski**
 - konfiguracja Swifta na maszynie wirtualnej
