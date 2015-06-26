@@ -12,4 +12,4 @@
 
 ## Niefunkcjonalne
 
-1. Spark - użycie Scali.
+1. Manifest w formacie YAML
